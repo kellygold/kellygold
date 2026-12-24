@@ -7,6 +7,8 @@ Hey, I’m Kelly. I built a voice agent that books golf tee times over the phone
 
 I built a [fake hotel](https://github.com/kellygold/no-api-no-problem) for a talk about how that works. You can book a room. Good luck checking in.
 
+I built [Rinsed](https://github.com/kellygold/rinsed) to redact PDFs on my Mac. It checks the text, form fields and scanned pages locally. Try copying the text under a black box. It’s gone.
+
 I made [InstaPi](https://github.com/kellygold/instapi) so my family could send photos to a picture frame, and [PLAyered](https://github.com/kellygold/playered) to turn photos into 3D prints.
 
 My [secondhand scanner](https://medium.com/@kellytgold/i-bought-a-scanner-on-facebook-marketplace-then-i-wrote-a-mac-app-for-it-924e49d5ee33) kept telling me there was no paper in it. There was. So I wrote [my own scanner app](https://github.com/kellygold/paper-in).
